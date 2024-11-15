@@ -37,6 +37,20 @@ Every class and there functions are in the `Instance` module.
 * ### Sprite2d
 [Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
 
+```js
+{
+Id: undefined,
+Type: undefined,
+Class: "Sprite2d",
+ParentValue: {…},
+Move: Move(parent),
+GetChildren: GetChildren(),
+GetDescendents: GetDescendents(),
+Script: Script(speed, instance),
+Parent: Getter & Setter,
+Position: {…}, … }
+```
+
 * ### Camera2d
 
 ## Event
