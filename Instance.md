@@ -12,6 +12,8 @@ This makes the most basic instance. It doesnt have any properties apart from the
 There are many different classes, from ones that you can see, to ones that are used for other purposes such as `Cooldown`.
 Every class and there functions are in the `Instance` module.
 
+# List of classes
+
 ## 2d
 * Instance2d
 * Sprite2d
