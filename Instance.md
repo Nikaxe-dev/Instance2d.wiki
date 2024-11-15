@@ -32,6 +32,7 @@ Every class and there functions are in the `Instance` module.
 # Classes
 ## 2d
 * ### Instance2d
+Inherits: [Instance](#Instance)
 Instance with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`
 
 * ### Sprite2d
