@@ -73,7 +73,7 @@ RotVelocity: Number
 ### Sprite2d
 [Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
 
-`.new(id, type, position, rotation, rotationvelocity, velocity, size, drawdata, zindex, parent)`
+`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, parent = Nowhere)`
 
 ```js
 {
@@ -95,7 +95,7 @@ ZIndex: Number
 ### Camera2d
 A camera. Useless on its own, set `Screen.Camera` to one of these instances and your game has a camera.
 
-`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, parent = Nowhere)`
+`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), zoom = 100, parent = Nowhere)`
 
 ```js
 {
