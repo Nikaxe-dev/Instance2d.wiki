@@ -54,6 +54,7 @@ Screen
 ## 2d
 ### Instance2d
 [Instance](#Instance) with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`.
+
 Inherits: [Instance](#Instance)
 
 `.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), parent = Nowhere)`
@@ -72,7 +73,8 @@ RotVelocity: Number
 ```
 
 ### Sprite2d
-[Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
+[Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`.
+
 Inherits: [Instance2d](#Instance2d)
 
 `.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, parent = Nowhere)`
@@ -96,6 +98,7 @@ ZIndex: Number
 
 ### Camera2d
 A camera. Useless on its own, set `Screen.Camera` to one of these instances and your game has a camera.
+
 Inherits: [Instance2d](#Instance2d)
 
 `.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), zoom = 100, parent = Nowhere)`
@@ -116,8 +119,9 @@ Zoom: Number%,
 
 ## Event
 ### Cooldown
-Inherits: [Instance](#Instance)
 Use this to add time into your game. Useful for weapon cooldowns, debree deletion, ect.
+
+Inherits: [Instance](#Instance)
 
 `.new(id, type, time = 1, loop = false, onend = function() {}, parent = Nowhere)`
 
