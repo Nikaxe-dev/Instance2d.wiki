@@ -107,6 +107,22 @@ Zoom: Number%,
 
 ## Event
 * ### Cooldown
+Use this to add time into your game. Useful for weapon cooldowns, debree deletion, ect.
+
+```js
+{
+Id: String,
+Type: String,
+Class: "Instance",
+Script: function,
+Parent: [Instance],
+Time: Number,
+Loop: Boolean,
+OnEnd: function,
+Playing: Boolean,
+MaxTime: Time
+}
+```
 
 ## Misc
 * ### Instance
@@ -123,7 +139,7 @@ Parent: [Instance],
 ```
 
 * ### Service
-The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance.
+The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.
 
 ```js
 {
