@@ -6,3 +6,7 @@ To create an instance, you have to use the `.new()` function.
 `Instance.new("id", "type", parent)`
 
 This makes the most basic instance. It doesnt have any properties apart from the ones needed, and can be used as folders for other instances.
+
+# The different classes
+
+There are many different classes, from ones that you can see, to ones that are used for other purposes such as `Cooldown`.
