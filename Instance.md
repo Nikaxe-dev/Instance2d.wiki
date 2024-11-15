@@ -12,7 +12,17 @@ This makes the most basic instance. It doesnt have any properties apart from the
 # The different classes
 
 There are many different classes, from ones that you can see, to ones that are used for other purposes such as `Cooldown`.
-Every class and there functions are in the `Instance` module.
+Every class and their functions are in the `Instance` module.
+
+To create a new one of any class you do:
+```js
+Instance.ClassNameHere.new(properties)
+```
+
+For example:
+```js
+Instance.Sprite2d.new("Player", "Player", Vector2.new(0, 0), 0, 0, Vector2.new(0, 0), Vector2.new(50, 50), DrawData.new(Enum.DrawType.Image, "images/player.png"), 0, Screen)
+```
 
 # List of classes
 
