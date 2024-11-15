@@ -39,16 +39,17 @@ Every class and there functions are in the `Instance` module.
 
 ```js
 {
-Id: undefined,
-Type: undefined,
+Id: String,
+Type: String,
 Class: "Sprite2d",
-ParentValue: {…},
+ParentValue: [Instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance),
 Move: Move(parent),
 GetChildren: GetChildren(),
 GetDescendents: GetDescendents(),
 Script: Script(speed, instance),
 Parent: Getter & Setter,
-Position: {…}, … }
+Position: [Vector2]()
+}
 ```
 
 * ### Camera2d
