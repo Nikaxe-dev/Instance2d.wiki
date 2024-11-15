@@ -35,6 +35,10 @@ Screen
 )
 ```
 
+# Parent Child Relationship
+Just like many other engines/frameworks, Instance2d is organized with a parent, child relationship between instances.
+Unlike JavaScript with the DOM and other ways of changing the projects organization, Instance2d lets you access instances very easily. Just like `luau` or `roblox lua`, you access instances like you do with files on a computer. Example: `Screen.Instance.Sprite2d`. This has a couple limitations though, such as instances needing a unique `id` inside their parents. You can still have the same `id` as another instance, that just means that it will return the first instance found when getting an instance with an `id`.
+
 # List of classes
 
 ## 2d
