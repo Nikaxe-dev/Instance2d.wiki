@@ -2,6 +2,8 @@
 
 # Services
 
+## [Game](https://github.com/Nikaxe-dev/Instance2d/wiki/Game)
+
 ## [Instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance)
 * [Creating an instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance#creating-an-instance)
 * [Creating an instance of a class](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance#the-different-classes)
