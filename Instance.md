@@ -147,6 +147,7 @@ MaxTime: Time
 ## Misc
 ### Instance
 The most basic instance you could have. Think of it like a `Node` in Godot.
+Every class of Instance inherits from this class.
 
 `.new(id, type, parent = Nowhere)`
 
@@ -162,6 +163,8 @@ Parent: [Instance],
 
 ### Service
 The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.
+
+Inherits: [Instance](#Instance)
 
 `.new(id, type, parent = Nowhere)`
 
