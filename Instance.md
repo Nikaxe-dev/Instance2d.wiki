@@ -73,6 +73,8 @@ RotVelocity: Number
 ### Sprite2d
 [Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
 
+`.new(id, type, position, rotation, rotationvelocity, velocity, size, drawdata, zindex, parent)`
+
 ```js
 {
 Class: "Sprite2d",
@@ -93,6 +95,8 @@ ZIndex: Number
 ### Camera2d
 A camera. Useless on its own, set `Screen.Camera` to one of these instances and your game has a camera.
 
+`.new(id, type, position, rotation, rotationvelocity, velocity, zoom, parent)`
+
 ```js
 {
 Id: String,
@@ -110,6 +114,8 @@ Zoom: Number%,
 ## Event
 ### Cooldown
 Use this to add time into your game. Useful for weapon cooldowns, debree deletion, ect.
+
+`.new(id, type, time, loop, onend, parent)`
 
 ```js
 {
@@ -130,6 +136,8 @@ MaxTime: Time
 ### Instance
 The most basic instance you could have. Think of it like a `Node` in Godot.
 
+`.new(id, type, parent)`
+
 ```js
 {
 Id: String,
@@ -142,6 +150,8 @@ Parent: [Instance],
 
 ### Service
 The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.
+
+`.new(id, type, parent)`
 
 ```js
 {
