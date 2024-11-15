@@ -3,6 +3,8 @@
 # Services
 
 ## [Game](https://github.com/Nikaxe-dev/Instance2d/wiki/Game)
+* [About](https://github.com/Nikaxe-dev/Instance2d/wiki/Game#About)
+* [Properties](https://github.com/Nikaxe-dev/Instance2d/wiki/Game#Properties)
 
 ## [Instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance)
 * [Creating an instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance#creating-an-instance)
