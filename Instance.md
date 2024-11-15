@@ -32,10 +32,11 @@ Every class and there functions are in the `Instance` module.
 # Classes
 ## 2d
 * ### Instance2d
-Inherits: [Instance](#Instance)
-Instance with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`
+[Instance](#Instance) with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`.
 
 * ### Sprite2d
+[Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
+
 * ### Camera2d
 
 ## Event
