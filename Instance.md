@@ -55,6 +55,8 @@ Screen
 ### Instance2d
 [Instance](#Instance) with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`.
 
+`.new(id, type, position, rotation, rotationvelocity, velocity, size, parent)`
+
 ```js
 {
 Id: String,
