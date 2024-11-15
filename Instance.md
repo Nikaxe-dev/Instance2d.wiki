@@ -40,15 +40,15 @@ Screen
 ## 2d
 * [Instance2d](#Instance2d)
 
-* Sprite2d
-* Camera2d
+* [Sprite2d](#Sprite2d)
+* [Camera2d](#Camera2d)
 
 ## Event
-* Cooldown
+* [Cooldown](Cooldown)
 
 ## Misc
-* Instance
-* Service
+* [Instance](Instance)
+* [Service](Service)
 
 # Classes
 ## 2d
