@@ -52,7 +52,7 @@ Screen
 
 # Classes
 ## 2d
-* ### Instance2d
+### Instance2d
 [Instance](#Instance) with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`.
 
 ```js
