@@ -12,7 +12,7 @@
 * [List of classes](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance#List-of-classes)
 * [Classes Documentation](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance#Classes)
 
-## Data
+## [Data](Data)
 
 ## RenderService
 
