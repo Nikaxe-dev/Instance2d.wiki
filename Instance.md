@@ -144,6 +144,8 @@ MaxTime: Time
 }
 ```
 
+`Cooldown.Play()` => Sets `Cooldown.Playing` to true, counting `Cooldown.Time` down to 0 and then running `Cooldown.OnEnd()`. Also runs any other tasks needed when starting a `Cooldown`.
+
 ## Basic
 ### Instance
 The most basic instance you could have. Think of it like a `Node` in Godot.
