@@ -55,7 +55,7 @@ Screen
 ### Instance2d
 [Instance](#Instance) with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`.
 
-`.new(id, type, position, rotation, rotationvelocity, velocity, size, parent)`
+`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), parent = Nowhere)`
 
 ```js
 {
@@ -95,7 +95,7 @@ ZIndex: Number
 ### Camera2d
 A camera. Useless on its own, set `Screen.Camera` to one of these instances and your game has a camera.
 
-`.new(id, type, position, rotation, rotationvelocity, velocity, zoom, parent)`
+`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, parent = Nowhere)`
 
 ```js
 {
@@ -115,7 +115,7 @@ Zoom: Number%,
 ### Cooldown
 Use this to add time into your game. Useful for weapon cooldowns, debree deletion, ect.
 
-`.new(id, type, time, loop, onend, parent)`
+`.new(id, type, time = 1, loop = false, onend = function() {}, parent = Nowhere)`
 
 ```js
 {
@@ -136,7 +136,7 @@ MaxTime: Time
 ### Instance
 The most basic instance you could have. Think of it like a `Node` in Godot.
 
-`.new(id, type, parent)`
+`.new(id, type, parent = Nowhere)`
 
 ```js
 {
@@ -151,7 +151,7 @@ Parent: [Instance],
 ### Service
 The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.
 
-`.new(id, type, parent)`
+`.new(id, type, parent = Nowhere)`
 
 ```js
 {
