@@ -44,11 +44,11 @@ Screen
 * [Camera2d](#Camera2d)
 
 ## Event
-* [Cooldown](Cooldown)
+* [Cooldown](#Cooldown)
 
 ## Misc
-* [Instance](Instance)
-* [Service](Service)
+* [Instance](#Instance)
+* [Service](#Service)
 
 # Classes
 ## 2d
