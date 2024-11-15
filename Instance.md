@@ -32,7 +32,7 @@ Every class and there functions are in the `Instance` module.
 # Classes
 ## 2d
 * ### Instance2d
-      Instance with a position, rotation, rotationvelocity, velocity, and size
+Instance with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`
 
 * ### Sprite2d
 * ### Camera2d
