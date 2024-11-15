@@ -60,13 +60,11 @@ Screen
 Id: String,
 Type: String,
 Class: "Sprite2d",
-ParentValue: [Instance],
-Move: Move(parent),
-GetChildren: GetChildren(),
-GetDescendents: GetDescendents(),
 Script: Script(speed, instance),
 Parent: [Instance],
-Position: [Vector2]
+Position: [Vector2],
+Rotation: Number,
+RotVelocity: Number
 }
 ```
 
@@ -84,13 +82,28 @@ Position: [Vector2],
 Size: [Vector2],
 Velocity: [Vector2],
 Rotation: Number,
-RotationVelocity: Number,
+RotVelocity: Number,
 Script: function,
 ZIndex: Number
 }
 ```
 
 * ### Camera2d
+A camera. Useless on its own, set `Screen.Camera` to one of these instances and your game has a camera.
+
+```js
+{
+Id: String,
+Type: String,
+Class: "Sprite2d",
+Script: function,
+Parent: [Instance],
+Position: [Vector2],
+Rotation: Number,
+RotVelocity: Number,
+Zoom: Number%,
+}
+```
 
 ## Event
 * ### Cooldown
@@ -116,7 +129,7 @@ The class every service uses. Not really useful to anything you'd do in a game. 
 {
 Id: String,
 Type: String,
-Class: "Instance",
+Class: "Service",
 Script: function,
 Parent: [Instance],
 }
