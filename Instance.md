@@ -42,13 +42,13 @@ Every class and there functions are in the `Instance` module.
 Id: String,
 Type: String,
 Class: "Sprite2d",
-ParentValue: [Instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance),
+ParentValue: ```[Instance](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance)```js,
 Move: Move(parent),
 GetChildren: GetChildren(),
 GetDescendents: GetDescendents(),
 Script: Script(speed, instance),
 Parent: Getter & Setter,
-Position: [Vector2]()
+Position: ```[Vector2]()```js
 }
 ```
 
