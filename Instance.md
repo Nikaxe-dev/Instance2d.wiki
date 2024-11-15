@@ -76,5 +76,28 @@ ZIndex: Number
 
 ## Misc
 * ### Instance
+The most basic instance you could have. Think of it like a `Node` in Godot.
+
+```js
+{
+Id: String,
+Type: String,
+Class: "Instance",
+Script: function,
+Parent: [Instance],
+}
+```
+
 * ### Service
+The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance.
+
+```js
+{
+Id: String,
+Type: String,
+Class: "Instance",
+Script: function,
+Parent: [Instance],
+}
+```
 
