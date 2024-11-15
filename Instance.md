@@ -1,7 +1,7 @@
 Instance is a service that allows you to create instances. It is the first one you need to learn. Without it, the engine would be useless.
 
 # Creating an instance
-To create an instance, you have to use the `.new` function.
+To create an instance, you have to use the `.new()` function.
 
 `Instance.new("id", "type", parent)`
 
