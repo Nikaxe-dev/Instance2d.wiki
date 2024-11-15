@@ -34,9 +34,6 @@ Every class and there functions are in the `Instance` module.
 * ### Instance2d
 [Instance](#Instance) with a `position`, `rotation`, `rotationvelocity`, `velocity`, and `size`.
 
-* ### Sprite2d
-[Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
-
 ```js
 {
 Id: String,
@@ -49,6 +46,26 @@ GetDescendents: GetDescendents(),
 Script: Script(speed, instance),
 Parent: [Instance],
 Position: [Vector2]
+}
+```
+
+* ### Sprite2d
+[Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`
+
+```js
+{
+Class: "Sprite2d",
+Id: String,
+Type: String,
+Parent: [Instance],
+DrawData: [DrawData],
+Position: [Vector2],
+Size: [Vector2],
+Velocity: [Vector2],
+Rotation: Number,
+RotationVelocity: Number,
+Script: function,
+ZIndex: Number
 }
 ```
 
