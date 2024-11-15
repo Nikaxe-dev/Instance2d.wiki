@@ -21,7 +21,18 @@ Instance.ClassNameHere.new(properties)
 
 For example:
 ```js
-Instance.Sprite2d.new("Player", "Player", Vector2.new(0, 0), 0, 0, Vector2.new(0, 0), Vector2.new(50, 50), DrawData.new(Enum.DrawType.Image, "images/player.png"), 0, Screen)
+Instance.Sprite2d.new(
+"Player",
+"Player",
+Vector2.new(0, 0),
+0,
+0,
+Vector2.new(0, 0),
+Vector2.new(50, 50),
+DrawData.new(Enum.DrawType.Image, "images/player.png"),
+0,
+Screen
+)
 ```
 
 # List of classes
