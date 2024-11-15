@@ -10,3 +10,7 @@ This makes the most basic instance. It doesnt have any properties apart from the
 # The different classes
 
 There are many different classes, from ones that you can see, to ones that are used for other purposes such as `Cooldown`.
+Every class and there functions are in the `Instance` module.
+
+[A list of all classes](https://github.com/Nikaxe-dev/Instance2d/wiki/All-Instance-Classes)
+
