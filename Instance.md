@@ -50,7 +50,7 @@ Unlike JavaScript with the DOM and other ways of changing the projects organizat
 ## Event
 * [Cooldown](#Cooldown)
 
-## Misc
+## Basic
 * [Instance](#Instance)
 * [Service](#Service)
 
@@ -144,7 +144,7 @@ MaxTime: Time
 }
 ```
 
-## Misc
+## Basic
 ### Instance
 The most basic instance you could have. Think of it like a `Node` in Godot.
 Every class of Instance inherits from this class.
@@ -160,6 +160,12 @@ Script: function,
 Parent: [Instance],
 }
 ```
+
+Instance.GetChildren() => Gets all children of the instance.
+
+Instance.GetDescendants() => Gets all descendants of the instance.
+
+Instance.Script(speed) => A script function that can be assigned to this instance. It is ran every frame.
 
 ### Service
 The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.
