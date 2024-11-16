@@ -23,6 +23,8 @@
 * [Functions](RenderService#Functions)
 
 ## [RunService](RunService)
+* [Functions](RunService#Functions)
+* [Properties](RunService#Properties)
 
 ## [InputService](InputService)
 
