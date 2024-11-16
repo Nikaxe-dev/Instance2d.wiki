@@ -177,6 +177,8 @@ Parent: [Instance],
 
 `Instance.Script(speed)` => A script function that can be assigned to this instance. It is ran every frame.
 
+`Instance.Destroy()` => Removes the instance and it's descendants completely from the game.
+
 ### Service
 The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.
 
