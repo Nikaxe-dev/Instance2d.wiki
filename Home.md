@@ -20,6 +20,7 @@
 * [Properties](Screen#Properties)
 
 ## [RenderService](RenderService)
+* [Functions](RenderService#Functions)
 
 ## [RunService](RunService)
 
