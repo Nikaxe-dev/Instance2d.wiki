@@ -2,3 +2,5 @@
 
 # Functions
 `RenderService.Draw(drawframe = DrawFrame.new())` => Draws the given [DrawFrame](Data#DrawFrame)
+
+`RenderService.LoadImage(directory = "Instance2d/placeholder.bmp")` => Loads the given `path` for use in `RenderService.Draw()`. Used internally to load images so they can be drawn to the screen.
