@@ -27,5 +27,7 @@
 * [Properties](RunService#Properties)
 
 ## [InputService](InputService)
+* [Functions](InputService#Functions)
+* [Properties](InputService#Properties)
 
 ## [Utils](Utils)
