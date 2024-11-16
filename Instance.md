@@ -133,7 +133,7 @@ Inherits: [Instance](#Instance)
 {
 Id: String,
 Type: String,
-Class: "Instance",
+Class: "Cooldown",
 Script: function,
 Parent: [Instance],
 Time: Number,
