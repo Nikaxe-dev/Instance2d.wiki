@@ -152,6 +152,8 @@ MaxTime: Time
 
 `Cooldown.Play()` => Sets `Cooldown.Playing` to true, also running any other tasks needed when starting a `Cooldown`.
 
+`Cooldown.Stop()` => Sets `Cooldown.Playing` to false, also running any other tasks needed when ending a `Cooldown`.
+
 `Cooldown.OnEnd()` => Assigned to the `Cooldown` on creation by the game. Runs when `Cooldown.Time <= 0`.
 
 ## Basic
