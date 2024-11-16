@@ -13,6 +13,8 @@
 * [Classes Documentation](https://github.com/Nikaxe-dev/Instance2d/wiki/Instance#Classes)
 
 ## [Data](Data)
+* [Enum](Data#Enum)
+* [DataTypes](Data#DataTypes)
 
 ## RenderService
 
