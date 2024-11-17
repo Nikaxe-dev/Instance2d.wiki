@@ -82,6 +82,10 @@ RotVelocity: Number
 }
 ```
 
+`Instance2d.Colliding(Instance2d | Sprite2d)` => Returns `true` if the `Instance2d` is colliding with the `Instance2d` | `Sprite2d`
+
+`Instance2d.GetCollison()` => Returns every instance touching itself.
+
 ### Sprite2d
 [Instance2d](#Instance2d) that is drawn to the screen dependent on its property `DrawData`.
 
