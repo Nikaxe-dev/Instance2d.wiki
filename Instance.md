@@ -31,6 +31,7 @@ Vector2.new(0, 0),
 Vector2.new(50, 50),
 DrawData.new(Enum.DrawType.Image, "images/player.png"),
 0,
+Enum.CollisionType.Rectangle,
 Screen
 )
 ```
@@ -67,7 +68,7 @@ Unlike JavaScript with the DOM and other ways of changing the projects organizat
 
 Inherits: [Instance](#Instance)
 
-`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), parent = Nowhere)`
+`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), collisiontype = Enum.CollisionType.Rectangle, parent = Nowhere)`
 
 ```js
 {
@@ -78,7 +79,8 @@ Script: Script(speed, instance),
 Parent: [Instance],
 Position: [Vector2],
 Rotation: Number,
-RotVelocity: Number
+RotVelocity: Number,
+CollisionType: [Enum.CollisionType]
 }
 ```
 
@@ -91,7 +93,7 @@ RotVelocity: Number
 
 Inherits: [Instance2d](#Instance2d)
 
-`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, parent = Nowhere)`
+`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, collisiontype = Enum.CollisionType.Rectangle, parent = Nowhere)`
 
 ```js
 {
@@ -106,7 +108,8 @@ Velocity: [Vector2],
 Rotation: Number,
 RotVelocity: Number,
 Script: function,
-ZIndex: Number
+ZIndex: Number,
+CollisionType: [Enum.CollisionType]
 }
 ```
 
