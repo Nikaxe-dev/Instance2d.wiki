@@ -9,6 +9,13 @@ Controls the way things are drawn in `RenderService.Draw(DrawFrame)`
 `Image`,
 `Circle`,
 
+### CollisionType
+Controls the way collision is detected for collidable objects.
+
+`Rectangle`,
+`Defined`,
+`Custom`
+
 # DataTypes
 ## Vector2
 Vector2 is a datatype for a `position`, `size`, or `velocity` on the screen.
