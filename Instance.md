@@ -21,19 +21,19 @@ Instance.ClassNameHere.new(properties)
 
 For example:
 ```js
-Instance.Sprite2d.new(
-"Player",
-"Player",
-Vector2.new(0, 0),
-0,
-0,
-Vector2.new(0, 0),
-Vector2.new(50, 50),
-DrawData.new(Enum.DrawType.Image, "images/player.png"),
-0,
-Enum.CollisionType.Rectangle,
-Screen
-)
+Instance.Sprite2d.new({
+    Id: "Player",
+    Type: "Player",
+    Position: Vector2.new(),
+    Rotation: 90,
+    RotVelocity: 0,
+    Size: Vector2.new(50, 50),
+    Velocity: Vector2.new(),
+    DrawData: DrawData.new(Enum.DrawType.PixelImage, "/images/player.png"),
+    ZIndex: 10,
+    CollisionType: Enum.CollisionType.Rectangle,
+    Parent: Screen
+})
 ```
 
 # Parent Child Relationship
@@ -68,7 +68,7 @@ Unlike JavaScript with the DOM and other ways of changing the projects organizat
 
 Inherits: [Instance](#Instance)
 
-`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), collisiontype = Enum.CollisionType.Rectangle, parent = Nowhere)`
+`.new({id, type, position: Vector2.new(), rotation: 0, rotationvelocity: 0, velocity: Vector2.new(), size: Vector2.new(50, 50), collisiontype: Enum.CollisionType.Rectangle, parent: Nowhere})`
 
 ```js
 {
@@ -93,7 +93,7 @@ CollisionType: [Enum.CollisionType]
 
 Inherits: [Instance2d](#Instance2d)
 
-`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), size = Vector2.new(50, 50), drawdata = DrawData.new(), zindex = 0, collisiontype = Enum.CollisionType.Rectangle, parent = Nowhere)`
+`.new({id, type, position: Vector2.new(), rotation: 0, rotationvelocity: 0, velocity: Vector2.new(), size: Vector2.new(50, 50), drawdata: DrawData.new(), zindex: 0, collisiontype: Enum.CollisionType.Rectangle, parent = Nowhere})`
 
 ```js
 {
@@ -118,7 +118,7 @@ A camera. Useless on its own, set `Screen.Camera` to one of these instances and 
 
 Inherits: [Instance2d](#Instance2d)
 
-`.new(id, type, position = Vector2.new(), rotation = 0, rotationvelocity = 0, velocity = Vector2.new(), zoom = 100, parent = Nowhere)`
+`.new({id, type, position: Vector2.new(), rotation: 0, rotationvelocity: 0, velocity: Vector2.new(), zoom: 100, parent: Nowhere)}`
 
 ```js
 {
@@ -140,7 +140,7 @@ Use this to add time into your game. Useful for weapon cooldowns, debree deletio
 
 Inherits: [Instance](#Instance)
 
-`.new(id, type, time = 1, loop = false, onend = function() {}, parent = Nowhere)`
+`.new({id, type, time: 1, loop: false, onend: function() {}, parent: Nowhere)}`
 
 ```js
 {
@@ -168,7 +168,7 @@ MaxTime: Time
 The most basic instance you could have. Think of it like a `Node` in Godot.
 Every class of Instance inherits from this class.
 
-`.new(id, type, parent = Nowhere)`
+`.new({id, type, parent: Nowhere})`
 
 ```js
 {
@@ -193,7 +193,7 @@ The class every service uses. Not really useful to anything you'd do in a game. 
 
 Inherits: [Instance](#Instance)
 
-`.new(id, type, parent = Nowhere)`
+`.new({id, type, parent: Nowhere})`
 
 ```js
 {
