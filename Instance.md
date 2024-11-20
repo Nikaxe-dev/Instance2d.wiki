@@ -4,7 +4,11 @@ Instance is a service that allows you to create instances. It is the first one y
 To create an instance, you have to use the `.new()` function.
 
 ```js
-Instance.new("id", "type", parent)
+Instance.new({
+    Id: "Instance",
+    Type: "Instance",
+    Parent: Screen,
+})
 ```
 
 This makes the most basic instance. It doesnt have any properties apart from the ones needed, and can be used as folders for other instances.
@@ -16,7 +20,9 @@ Every class and their functions are in the `Instance` module.
 
 To create a new one of any class you do:
 ```js
-Instance.ClassNameHere.new(properties)
+Instance.ClassNameHere.new({
+
+})
 ```
 
 For example:
