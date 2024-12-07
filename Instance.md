@@ -47,7 +47,7 @@ Just like many other engines/frameworks, Instance2d is organized with a parent, 
 Unlike JavaScript with the DOM and other ways of changing the projects organization, Instance2d lets you access instances very easily. Just like `luau (roblox lua)`, you access instances like you do with files on a computer. Example: `Screen.Player.Gun`. This has a couple limitations though, such as instances needing a unique `id` inside their parents. You can still have the same `id` as another instance, that just means that it will return the first instance found when getting an instance with an `id`.
 
 # Functions
-* `Instance.new(id, type, parent = Nowhere)` => Creates a new instance of the class `Instance`. Used in every `.new()` function of the module.
+* `Instance.new({Id: String, Type: String, Parent: Instance})` => Creates a new instance of the class `Instance`. Used in every `.new()` function of the module.
 * `Instance.isinstance(object = {})` => Returns if the given `Object` is an instance.
 * `Instance.giveinstance(instance, id, type, classname)` => Gives the given `Object` | `Instance` the correct properties if they dont have them.
 * `Instance.giveinstancefunctions(instance)` => Gives the given `Object` | `Instance` the basic functions needed for every instance. Used internally inside `Instance.giveinstance()`.
