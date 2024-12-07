@@ -190,6 +190,8 @@ Parent: [Instance],
 
 `Instance.GetDescendants()` => Gets all descendants of the instance.
 
+`Instance.IsA(classname = Instance.ClassNameHere | "ClassNameHere")` => Returns if the instance is the given class.
+
 `Instance.Script(speed)` => A script function that can be assigned to this instance. It is ran every frame.
 
 `Instance.Destroy()` => Removes the instance and it's descendants completely from the game.
