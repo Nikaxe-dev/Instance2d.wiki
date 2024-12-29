@@ -23,4 +23,10 @@
 
 # Properties
 
-`BackgroundColor3`: Color3 that controls the color of the background.
+- `BackgroundColor3`: Color3 that controls the color of the background.
+- `DoDisableRightClickMenu`: Controls if the right click menu is disabled.
+
+# Functions
+
+- `Init(canvas)` => Initiates the game, and the services.
+- `Start(gameloop = function() { RunService.frame() })` => Starts the gameloop.
