@@ -13,9 +13,9 @@ Controls the way things are drawn in `RenderService.Draw(DrawFrame)`
 ### CollisionType
 Controls the way collision is detected for collidable objects.
 
-- `Rectangle`,
-- `Defined`,
-- `Custom`
+- `Rectangle` - Uses the `instance.CollisionShape` as a rectangle (use `Vector2` for the `CollisionShape`),
+- `Defined` - Uses the `instance.Size` parameter.,
+- `Custom` - (To Be Added) Uses the `instance.CollisionShape` as a list of points. (May become a new datatype.)
 
 # DataTypes
 ## Vector2
