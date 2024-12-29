@@ -1,7 +1,3 @@
-# Introduction
-
-# Services
-
 ## [Game](Game)
 * [About](Game#About)
 * [Properties](Game#Properties)
