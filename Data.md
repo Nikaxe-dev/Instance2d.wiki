@@ -6,6 +6,7 @@ Most of them can be instanced with the function `.new()`
 Controls the way things are drawn in `RenderService.Draw(DrawFrame)`
 
 - `Rectangle` - Draws it as a rectangle,
+- `PixelImage` - Draws it as a pixelated image,
 - `Image` - Draws it as an image,
 - `Circle` - Draws it as a circle,
 
