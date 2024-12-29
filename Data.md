@@ -10,7 +10,7 @@ Controls the way things are drawn in `RenderService.Draw(DrawFrame)`
 - `Image` - Draws it as an image,
 - `Circle` - Draws it as a circle,
 
-### CollisionType
+### CollisionType (Collision is to be added!)
 Controls the way collision is detected for collidable objects.
 
 - `Rectangle` - Uses the `instance.CollisionShape` as a rectangle (use `Vector2` for the `CollisionShape`),
