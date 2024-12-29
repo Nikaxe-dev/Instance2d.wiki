@@ -12,9 +12,9 @@ Controls the way things are drawn in `RenderService.Draw(DrawFrame)`
 ### CollisionType
 Controls the way collision is detected for collidable objects.
 
-`Rectangle`,
-`Defined`,
-`Custom`
+- `Rectangle`,
+- `Defined`,
+- `Custom`
 
 # DataTypes
 ## Vector2
