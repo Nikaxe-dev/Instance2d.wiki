@@ -2,7 +2,7 @@
 
 # Functions
 * `InputService.KeyDown(key)` => Returns if a key is down.
-* `InputService.BeginListen()` => Begins listening for inputs and updating the services properties.
+* `InputService.BeginListen()` => Begins listening for inputs and updating the services properties. (Automatically executed on import)
 
 # Properties
 ## `Keyboard`
