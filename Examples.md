@@ -89,7 +89,7 @@ Game.Start(gameloop)
 
 Example of the `cooldown` class.
 
-[Try it out](https://nikaxe-dev.github.io/Instance2d/examples/Cooldown_Class_Test/)
+[Try it out](https://nikaxe-dev.github.io/Instance2d/examples/Cooldown_Class_Example/)
 
 ```js
 // Import Instance2d's and set the games properties.
