@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Data - Instance2d - Documentation</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Data";
+        var mkdocs_page_input_path = "Data.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Instance2d - Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Home/">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Game/">Game</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../InputService/">InputService</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Instance/">Instance</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../RenderService/">RenderService</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../RunService/">RunService</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Screen/">Screen</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Data</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#drawtype">DrawType</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#collisiontype-collision-is-to-be-added">CollisionType (Collision is to be added!)</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Instance2d - Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Data</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <p>There are many different datatypes in Instance2d, and this wikipage is for classifying them.
+Most of them can be instanced with the function <code>.new()</code></p>
+<h1 id="enum">Enum</h1>
+<h3 id="drawtype">DrawType</h3>
+<p>Controls the way things are drawn in <code>RenderService.Draw(DrawFrame)</code></p>
+<ul>
+<li><code>Rectangle</code> - Draws it as a rectangle,</li>
+<li><code>PixelImage</code> - Draws it as a pixelated image,</li>
+<li><code>Image</code> - Draws it as an image,</li>
+<li><code>Circle</code> - Draws it as a circle,</li>
+</ul>
+<h3 id="collisiontype-collision-is-to-be-added">CollisionType (Collision is to be added!)</h3>
+<p>Controls the way collision is detected for collidable objects.</p>
+<ul>
+<li><code>Rectangle</code> - Uses the <code>instance.CollisionShape</code> as a rectangle (use <code>Vector2</code> for the <code>CollisionShape</code>),</li>
+<li><code>Defined</code> - Uses the <code>instance.Size</code> parameter.,</li>
+<li><code>Custom</code> - (To Be Added) Uses the <code>instance.CollisionShape</code> as a list of points. (May become a new datatype.)</li>
+</ul>
+<h1 id="datatypes">DataTypes</h1>
+<h2 id="vector2">Vector2</h2>
+<p>Vector2 is a datatype for a <code>position</code>, <code>size</code>, or <code>velocity</code> on the screen.</p>
+<p><code>Vector2.new(x = 0, y = x)</code></p>
+<pre><code class="language-js">{
+&quot;x&quot;: Number,
+&quot;y&quot;: Number,
+
+&quot;Takeaway&quot;: function(takeawayvector = Vector2.new()) {
+return Vector2.new(vector.x - takeawayvector.x, vector.y - takeawayvector.y)
+},
+
+&quot;Divide&quot;: function(dividevector) {
+return Vector2.new(vector.x / dividevector.x, vector.y / dividevector.y)
+},
+
+&quot;PointTowards&quot;: function(towards) {
+return Vector2.takeaway(towards, vector).Direction
+},
+
+get Magnitude() {
+return Math.sqrt((vector.x * vector.x) + (vector.y * vector.y))
+},
+
+get Direction() {
+let angle = (Math.atan2(vector.y, vector.x) / Math.PI) * 180
+return angle
+},
+}
+</code></pre>
+<p><code>Vector2.Takeaway(takeawayvector = Vector2.new())</code> =&gt; returns the <code>Vector2</code> with it's x and y components taken away by the <code>takeawayvectors</code> components.</p>
+<p><code>Vector2.Divide(dividevector = Vector2.new())</code> =&gt; returns the <code>Vector2</code> with it's x and y components divided by the <code>dividevectors</code> components.</p>
+<p><code>Vector2.PointTowards(towards = Vector2.new())</code> =&gt; returns the direction the <code>Vector2</code> would point to <code>towards</code>.</p>
+<h2 id="color3">Color3</h2>
+<p>Returns a new <code>RGB</code> color.</p>
+<p><code>Color3.new(r = 0, g = 0, b = 0)</code></p>
+<pre><code class="language-js">{
+&quot;r&quot;: Number,
+&quot;g&quot;: Number,
+&quot;b&quot;: Number
+}
+</code></pre>
+<h2 id="drawdata">DrawData</h2>
+<p>The data used by <code>Sprite2d</code>'s that includes the type, and the <code>TextureURL</code> | <code>Color3</code>.</p>
+<p><code>DrawData.new(DrawType = Enum.DrawType.Rectangle, Type = "placeholder.bmp" | Color3.new())</code></p>
+<pre><code class="language-js">{
+&quot;DrawType&quot;: [Enum.DrawType],
+&quot;Type&quot;: [&quot;placeholder.bmp&quot; | [Color3]]
+}
+</code></pre>
+<h2 id="drawframe">DrawFrame</h2>
+<p>The data used by <code>RenderService.Draw()</code> to draw something on a screen.</p>
+<p><code>DrawFrame.new(drawdata = DrawData.new(), position = Vector2.new(), rotation = 0, size = Vector2.new(), gui = false)</code></p>
+<pre><code class="language-js">{
+&quot;DrawData&quot;: [DrawData],
+&quot;Position&quot;: [Vector2],
+&quot;Rotation&quot;: Number,
+&quot;Size&quot;: [Vector2],
+&quot;Gui&quot;: Boolean,
+}
+</code></pre>
+<p><code>DrawFrame.Gui</code> =&gt; A property controlling whether the camera is considered in the position.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Screen/" class="btn btn-neutral float-left" title="Screen"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Screen/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

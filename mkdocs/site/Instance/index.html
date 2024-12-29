@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Instance - Instance2d - Documentation</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Instance";
+        var mkdocs_page_input_path = "Instance.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Instance2d - Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Home/">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Game/">Game</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../InputService/">InputService</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Instance</a>
+    <ul class="current">
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../RenderService/">RenderService</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../RunService/">RunService</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Screen/">Screen</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Data/">Data</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Instance2d - Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Instance</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <p>Instance is a service that allows you to create instances. It is the first one you need to learn. Without it, the engine would be useless.</p>
+<h1 id="creating-an-instance">Creating an instance</h1>
+<p>To create an instance, you have to use the <code>.new()</code> function.</p>
+<pre><code class="language-js">Instance.new({
+    Id: &quot;Instance&quot;,
+    Type: &quot;Instance&quot;,
+    Parent: Screen,
+})
+</code></pre>
+<p>This makes the most basic instance. It doesnt have any properties apart from the ones needed, and can be used as folders for other instances.</p>
+<h1 id="the-different-classes">The different classes</h1>
+<p>There are many different classes, from ones that you can see, to ones that are used for other purposes such as <code>Cooldown</code>.
+Every class and their functions are in the <code>Instance</code> module.</p>
+<p>To create a new one of any class you do:</p>
+<pre><code class="language-js">Instance.ClassNameHere.new({
+
+})
+</code></pre>
+<p>For example:</p>
+<pre><code class="language-js">Instance.Sprite2d.new({
+    Id: &quot;Player&quot;,
+    Type: &quot;Player&quot;,
+    Position: Vector2.new(),
+    Rotation: 90,
+    RotVelocity: 0,
+    Size: Vector2.new(50, 50),
+    Velocity: Vector2.new(),
+    DrawData: DrawData.new(Enum.DrawType.PixelImage, &quot;/images/player.png&quot;),
+    ZIndex: 10,
+    CollisionType: Enum.CollisionType.Rectangle,
+    Parent: Screen
+})
+</code></pre>
+<h1 id="parent-child-relationship">Parent Child Relationship</h1>
+<p>Just like many other engines/frameworks, Instance2d is organized with a parent, child relationship between instances.
+Unlike JavaScript with the DOM and other ways of changing the projects organization, Instance2d lets you access instances very easily. Just like <code>luau (roblox lua)</code>, you access instances like you do with files on a computer. Example: <code>Screen.Player.Gun</code>. This has a couple limitations though, such as instances needing a unique <code>id</code> inside their parents. You can still have the same <code>id</code> as another instance, that just means that it will return the first instance found when getting an instance with an <code>id</code>.</p>
+<h1 id="functions">Functions</h1>
+<ul>
+<li><code>Instance.new({Id: String, Type: String, Parent: Instance})</code> =&gt; Creates a new instance of the class <code>Instance</code>. Used in every <code>.new()</code> function of the module.</li>
+<li><code>Instance.isinstance(object = {})</code> =&gt; Returns if the given <code>Object</code> is an instance.</li>
+<li><code>Instance.giveinstance(instance, id, type, classname)</code> =&gt; Gives the given <code>Object</code> | <code>Instance</code> the correct properties if they dont have them.</li>
+<li><code>Instance.giveinstancefunctions(instance)</code> =&gt; Gives the given <code>Object</code> | <code>Instance</code> the basic functions needed for every instance. Used internally inside <code>Instance.giveinstance()</code>.</li>
+</ul>
+<h1 id="list-of-classes">List of classes</h1>
+<h2 id="2d">2d</h2>
+<ul>
+<li>
+<p><a href="#Instance2d">Instance2d</a></p>
+</li>
+<li>
+<p><a href="#Sprite2d">Sprite2d</a></p>
+</li>
+<li><a href="#Camera2d">Camera2d</a></li>
+</ul>
+<h2 id="event">Event</h2>
+<ul>
+<li><a href="#Cooldown">Cooldown</a></li>
+</ul>
+<h2 id="basic">Basic</h2>
+<ul>
+<li><a href="#Instance">Instance</a></li>
+<li><a href="#Service">Service</a></li>
+</ul>
+<h1 id="classes">Classes</h1>
+<h2 id="2d_1">2d</h2>
+<h3 id="instance2d">Instance2d</h3>
+<p><a href="#Instance">Instance</a> with a <code>position</code>, <code>rotation</code>, <code>rotationvelocity</code>, <code>velocity</code>, and <code>size</code>.</p>
+<p>Inherits: <a href="#Instance">Instance</a></p>
+<p><code>.new({id, type, position: Vector2.new(), rotation: 0, rotationvelocity: 0, velocity: Vector2.new(), size: Vector2.new(50, 50), collisiontype: Enum.CollisionType.Rectangle, parent: Nowhere})</code></p>
+<pre><code class="language-js">{
+Id: String,
+Type: String,
+Class: &quot;Sprite2d&quot;,
+Script: Script(speed, instance),
+Parent: [Instance],
+Position: [Vector2],
+Rotation: Number,
+RotVelocity: Number,
+CollisionType: [Enum.CollisionType]
+}
+</code></pre>
+<p><code>Instance2d.Colliding(Instance2d | Sprite2d)</code> =&gt; Returns <code>true</code> if the <code>Instance2d</code> is colliding with the <code>Instance2d</code> | <code>Sprite2d</code></p>
+<p><code>Instance2d.GetCollison()</code> =&gt; Returns every instance touching itself.</p>
+<h3 id="sprite2d">Sprite2d</h3>
+<p><a href="#Instance2d">Instance2d</a> that is drawn to the screen dependent on its property <code>DrawData</code>.</p>
+<p>Inherits: <a href="#Instance2d">Instance2d</a></p>
+<p><code>.new({id, type, position: Vector2.new(), rotation: 0, rotationvelocity: 0, velocity: Vector2.new(), size: Vector2.new(50, 50), drawdata: DrawData.new(), zindex: 0, collisiontype: Enum.CollisionType.Rectangle, parent = Nowhere})</code></p>
+<pre><code class="language-js">{
+Class: &quot;Sprite2d&quot;,
+Id: String,
+Type: String,
+Parent: [Instance],
+DrawData: [DrawData],
+Position: [Vector2],
+Size: [Vector2],
+Velocity: [Vector2],
+Rotation: Number,
+RotVelocity: Number,
+Script: function,
+ZIndex: Number,
+CollisionType: [Enum.CollisionType]
+}
+</code></pre>
+<h3 id="camera2d">Camera2d</h3>
+<p>A camera. Useless on its own, set <code>Screen.Camera</code> to one of these instances and your game has a camera.</p>
+<p>Inherits: <a href="#Instance2d">Instance2d</a></p>
+<p><code>.new({id, type, position: Vector2.new(), rotation: 0, rotationvelocity: 0, velocity: Vector2.new(), zoom: 100, parent: Nowhere)}</code></p>
+<pre><code class="language-js">{
+Id: String,
+Type: String,
+Class: &quot;Sprite2d&quot;,
+Script: function,
+Parent: [Instance],
+Position: [Vector2],
+Rotation: Number,
+RotVelocity: Number,
+Zoom: Number%,
+}
+</code></pre>
+<h2 id="event_1">Event</h2>
+<h3 id="cooldown">Cooldown</h3>
+<p>Use this to add time into your game. Useful for weapon cooldowns, debree deletion, ect.</p>
+<p>Inherits: <a href="#Instance">Instance</a></p>
+<p><code>.new({id, type, time: 1, loop: false, onend: function() {}, parent: Nowhere)}</code></p>
+<pre><code class="language-js">{
+Id: String,
+Type: String,
+Class: &quot;Cooldown&quot;,
+Script: function,
+Parent: [Instance],
+Time: Number,
+Loop: Boolean,
+OnEnd: function,
+Playing: Boolean,
+MaxTime: Time
+}
+</code></pre>
+<p><code>Cooldown.Play()</code> =&gt; Sets <code>Cooldown.Playing</code> to true, also running any other tasks needed when starting a <code>Cooldown</code>.</p>
+<p><code>Cooldown.Stop()</code> =&gt; Sets <code>Cooldown.Playing</code> to false, also running any other tasks needed when ending a <code>Cooldown</code>.</p>
+<p><code>Cooldown.OnEnd()</code> =&gt; Assigned to the <code>Cooldown</code> on creation by the game. Runs when <code>Cooldown.Time &lt;= 0</code>.</p>
+<h2 id="basic_1">Basic</h2>
+<h3 id="instance">Instance</h3>
+<p>The most basic instance you could have. Think of it like a <code>Node</code> in Godot.
+Every class of Instance inherits from this class.</p>
+<p><code>.new({id, type, parent: Nowhere})</code></p>
+<pre><code class="language-js">{
+Id: String,
+Type: String,
+Class: &quot;Instance&quot;,
+Script: function,
+Parent: [Instance],
+}
+</code></pre>
+<p><code>Instance.GetChildren()</code> =&gt; Gets all children of the instance.</p>
+<p><code>Instance.GetDescendants()</code> =&gt; Gets all descendants of the instance.</p>
+<p><code>Instance.IsA(classname = Instance.ClassNameHere | "ClassNameHere")</code> =&gt; Returns if the instance is the given class.</p>
+<p><code>Instance.Script(speed)</code> =&gt; A script function that can be assigned to this instance. It is ran every frame.</p>
+<p><code>Instance.Destroy()</code> =&gt; Removes the instance and it's descendants completely from the game.</p>
+<h3 id="service">Service</h3>
+<p>The class every service uses. Not really useful to anything you'd do in a game. It's the same as an Instance, just with the Parent property locked.</p>
+<p>Inherits: <a href="#Instance">Instance</a></p>
+<p><code>.new({id, type, parent: Nowhere})</code></p>
+<pre><code class="language-js">{
+Id: String,
+Type: String,
+Class: &quot;Service&quot;,
+Script: function,
+Parent: [Instance],
+}
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../InputService/" class="btn btn-neutral float-left" title="InputService"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../RenderService/" class="btn btn-neutral float-right" title="RenderService">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../InputService/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../RenderService/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
