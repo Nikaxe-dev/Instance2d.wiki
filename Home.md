@@ -1,4 +1,4 @@
-![image](/images/Text_And_Icon.svg)
+![image](nikaxe-dev.github.io/Instance2d/images/Text_And_Icon.svg)
 
 ---
 
