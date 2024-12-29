@@ -4,6 +4,8 @@
 
 `import {Game, Instance, InputService, Screen, RunService, Nowhere, Color3, Vector2, Enum, DrawData} from 'https://nikaxe-dev.github.io/Instance2d/Instance2d.js'`
 
+### [Examples](Examples)
+
 ## [Game](Game)
 * [About](Game#About)
 * [Properties](Game#Properties)
