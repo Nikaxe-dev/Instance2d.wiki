@@ -4,7 +4,8 @@
 
 ```js
 {
-    "BackgroundColor3": [Color3]
+    "BackgroundColor3": [Color3],
+    "DoDisableRightClickMenu": Boolean,
 
     "Screen": Screen,
     "Instance": Instance,
@@ -12,6 +13,10 @@
     "RunService": RunService,
     "RenderService": RenderService,
     "InputService": InputService,
+
+    "Init": function(canvas),
+
+    "Start": function(gameloop = function() { RunService.frame() })
 }
 
 ```
