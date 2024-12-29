@@ -5,9 +5,9 @@ Most of them can be instanced with the function `.new()`
 ### DrawType
 Controls the way things are drawn in `RenderService.Draw(DrawFrame)`
 
-`Rectangle` - Draws it as a rectangle,
-`Image` - Draws it as an image,
-`Circle` - Draws it as a circle,
+- `Rectangle` - Draws it as a rectangle,
+- `Image` - Draws it as an image,
+- `Circle` - Draws it as a circle,
 
 ### CollisionType
 Controls the way collision is detected for collidable objects.
