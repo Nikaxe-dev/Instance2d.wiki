@@ -1,5 +1,3 @@
-# Instance2D Examples:
-
 - ## Simple Player Controller
 
 Example of a very simple player controler written using this framework
