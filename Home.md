@@ -1,4 +1,4 @@
-![image not loaded](https://nikaxe-dev.github.io/Instance2d/images/Text_And_Icon.svg)
+![Text_And_Icon.svg](https://nikaxe-dev.github.io/Instance2d/images/Text_And_Icon.svg)
 
 ---
 
