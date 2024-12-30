@@ -29,7 +29,7 @@ RunService.GameSpeed = 1
 // Initialize the game with the canvas and the gameloop function.
 
 function gameloop() {
-    // Set the screens size (optional)
+    // Set the screens size (optional but recommended)
     Screen.Size = Vector2.new(window.innerWidth, window.innerHeight)
 
     RunService.frame()
