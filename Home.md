@@ -1,4 +1,4 @@
-![Text_And_Icon.svg](https://nikaxe-dev.github.io/Instance2d/images/Text_And_Icon.svg)
+![Text_And_Icon.svg](https://instance2d.js.org/images/Text_And_Icon.svg)
 
 ---
 
