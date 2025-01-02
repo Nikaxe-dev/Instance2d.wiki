@@ -1,3 +1,5 @@
+You can find the better, updated more in-site wiki [here](https://instance2d.js.org/documentation)
+
 ![Text_And_Icon.svg](https://instance2d.js.org/images/Text_And_Icon.svg)
 
 ---
