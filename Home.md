@@ -1,4 +1,4 @@
-You can find the better, updated in-site wiki [here](https://instance2d.js.org/documentation)
+Note: Please use the [in-site wiki](https://instance2d.js.org/documentation) instead of this. It provides more features, and is updated more than this one.
 
 ![Text_And_Icon.svg](https://instance2d.js.org/images/Text_And_Icon.svg)
 
